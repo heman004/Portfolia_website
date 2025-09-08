@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           margin: 0;
+           height: 100vh;
+           background: linear-gradient(135deg, #1E1E2F, #00ADB5);
+        }
+        #div{
+            text-align: center;
+            margin-top: 250px;
+        }
+    </style>
+</head>
+<body>
+    <div id="div">
+        <h2>Welcome to hemanathan website</h2>
+        <h4 id="enter">Press Enter Key</h4>
+    </div>
+    <script>
+        const enter = document.getElementById('enter');
+        document.addEventListener('keydown', (event) => {
+            if(event.key === 'Enter'){
+                window.location.href = 'home.html';
+            }
+        })
+    </script>
+</body>
+</html>
