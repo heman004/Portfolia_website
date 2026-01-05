@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Heman</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -12,12 +12,14 @@
         line-height: 25px;
         font-family: 'Times New Roman', Times, serif;
         font-weight: 700;
-        color: white;
+        /* color: white; */
         font-size: large;
+    }
+    body{
+        color: white;
     }
     #card-1{
         border: 1px solid black;
-        /* margin: 50px; */
         padding: 50px;
         margin-top: 100px;
         margin-bottom: 50px;
@@ -25,13 +27,11 @@
         background-color: #1E1E2F;
     }
     #card-3{
-        /* border: 1px solid black; */
         background-color: #1E1E2F;
         padding: 50px;
         margin-bottom: 50px;
     }
     #skills{
-        /* border: 1px solid black; */
         background-color: #1E1E2F;
         padding: 50px; 
         margin-bottom: 50px;       
@@ -110,8 +110,141 @@
     #change3:hover{
         color: #00ADB5;
     }    
+         .about-card {
+        border: 1px solid black;
+        text-align: center;
+        padding: 25px;
+        margin: 10px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        background-color: #1E1E2F;
+    }
+    
+    .about-card:hover {
+        background-color: #00ADB5;
+        border-color: #00ADB5;
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 173, 181, 0.3);
+    }
+    
+    .about-card:hover h4,
+    .about-card:hover p,
+    .about-card:hover a {
+        color: white !important;
+    }
+    
+    .about-card:hover i {
+        color: white !important;
+    }
+
+    .skill-card {
+        border: 1px solid black;
+        padding: 20px;
+        text-align: center;
+        margin: 10px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        background-color: #1E1E2F;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .skill-card:hover {
+        background-color: #00ADB5;
+        border-color: #00ADB5;
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 173, 181, 0.3);
+    }
+    
+    .skill-card:hover h6,
+    .skill-card:hover p {
+        color: white !important;
+    }
+    
+    .skill-card:hover i {
+        color: white !important;
+    }
+    
+    .contact-info-card {
+        display: flex;
+        margin-bottom: 25px;
+        padding: 15px;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+    
+    .contact-info-card:hover {
+        background-color: #00ADB5;
+    }
+    
+    .contact-info-card:hover i {
+        background-color: white !important;
+        color: #00ADB5 !important;
+    }
+    
+    .contact-info-card:hover p,
+    .contact-info-card:hover a {
+        color: white !important;
+    }
+    
+    .profile-card {
+        transition: all 0.3s ease;
+        overflow: hidden;
+        border-radius: 10px;
+    }
+    
+    .profile-card img {
+        transition: all 0.3s ease;
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+    
+    .profile-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 173, 181, 0.3);
+    }
+    
+    .profile-card:hover img {
+        transform: scale(1.05);
+    }
+    
+    .about-text-card {
+        padding: 20px;
+        transition: all 0.3s ease;
+        border-radius: 10px;
+    }
+    
+    .about-text-card:hover {
+        background-color: rgba(0, 173, 181, 0.1);
+        border-left: 5px solid #00ADB5;
+    }
+    
+    .btn-hover {
+        transition: all 0.3s ease;
+    }
+    
+    .btn-hover:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0, 173, 181, 0.4);
+    }
+    
+    .footer-link {
+        transition: all 0.3s ease;
+        display: inline-block;
+    }
+    
+    .footer-link:hover {
+        transform: translateY(-3px);
+        color: #00ADB5 !important;
+    }
   </style>
 </head>
+
 <body>
    <header>
    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color: #1E1E2F;">
@@ -148,147 +281,150 @@
            <div class="col-12-lg">
               <div class="row">
                   <div class="col-md-3 col-lg-6" >
-                     <div class="card-shadow">
+                     <div class="profile-card">
                         <img src="./image/1.jpg" alt="Heman">
                      </div>
                   </div>
                   <div class="col-md-5 col-lg-5" id="card-2" style="padding-top: 50px;">
-                      <div class="card-shadow">
+                      <div class="about-text-card">
                         <h2 style="font-weight: 900;">Hi, I'm Hemanathan S N </h2>
                         <h4 style="font-weight: 800;">Mern Stack Developer</h4>
-                        <p style="text-align: justify; text-indent: 45px;">Hi, I’m Hemanathan, a passionate MERN Stack Developer who loves building responsive and user-friendly web applications. I enjoy working with MongoDB, Express.js, React.js, and Node.js, and I’m constantly learning to improve my coding skills.</p>
-                        <a href="#card-3"><button class="btn"  id="btn1">About Me</button></a>
-                        <a href="#contact"><button class="btn btn-light" id="btn2">Contact</button></a>
+                        <p style="text-align: justify; text-indent: 45px;">Hi, I'm Hemanathan, a passionate MERN Stack Developer who loves building responsive and user-friendly web applications. I enjoy working with MongoDB, Express.js, React.js, and Node.js, and I'm constantly learning to improve my coding skills.</p>
+                        <a href="#card-3"><button class="btn btn-hover" id="btn1">About Me</button></a>
+                        <a href="#contact"><button class="btn btn-light btn-hover" id="btn2">Contact</button></a>
                       </div>
                   </div>
               </div>
            </div>
        </div>
    </section>
+   
    <section class="container" id="card-3">
        <div class="row">
           <div class="col-lg-12">
               <div class="row">
                   <div class="col-md-6" >
-                      <div>
+                      <div class="about-text-card">
                          <h1 style="border-bottom: 2px solid white; display: inline-block; margin: 0 auto; color: #00ADB5;">About Me</h1>
-                         <p style="padding-top: 10px; text-indent: 55px;">I am a fresher Mern Stack Developer with skills in HTML, CSS, Javascript, Node.hs, React.js, MonogDB, Express.js and Bootstrap. I have worked on full-stack projects and built user-friendly websites. I focus on problem-solving and writing clean, efficient code. I am eager to learn new technologies and grow as a developer. My goal is to contribute to a strong development team and create useful web solutions.</p>
-                         <p style="padding-top: 10px; text-indent: 55px;">As a fresher, I have built projects like portfolio website, calculater, todo-list, which helped me improve both my frontend and backend skills. I love solving problems, learning new technologies, and writing clean code.</p>
+                         <p style="padding-top: 10px; text-indent: 55px;">I am a fresher Mern Stack Developer with skills in HTML, CSS, Javascript, Node.js, React.js, MongoDB, Express.js and Bootstrap. I have worked on full-stack projects and built user-friendly websites. I focus on problem-solving and writing clean, efficient code. I am eager to learn new technologies and grow as a developer. My goal is to contribute to a strong development team and create useful web solutions.</p>
+                         <p style="padding-top: 10px; text-indent: 55px;">As a fresher, I have built projects like portfolio website, calculator, todo-list, which helped me improve both my frontend and backend skills. I love solving problems, learning new technologies, and writing clean code.</p>
                          <p style="padding-top: 10px; text-indent: 55px; padding-bottom: 10px;">My goal is to grow as a Full Stack Developer and contribute to impactful projects in the IT industry. I am excited to join a professional team where I can apply my skills, keep learning, and add value through technology.</p>
                       </div>
                 </div>
                 <div class="col-lg-6">
                     <div class="row">
-                        <div class="col-lg-6" style="border: 1px solid black; text-align: center; padding: 25px; margin: 10px;">
-                            <div><i class="fa-solid fa-graduation-cap"  style="color: #00ADB5; font-size: 2.5em;"></i></div>
+                        <div class="col-lg-6 about-card">
+                            <div><i class="fa-solid fa-graduation-cap" style="color: #00ADB5; font-size: 2.5em;"></i></div>
                             <h4>Education</h4>
                             <P>Bsc.Mathematics <br> Government Arts College, <br> Paramakudi.</P>
                         </div>
-                        <div class="col-lg-5" style="border: 1px solid black; text-align: center;  padding: 25px; margin: 10px;">
+                        <div class="col-lg-5 about-card">
                             <div><i class="fa-solid fa-location-dot" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                             <h4>Location</h4>
                             <p>Chennai, India</p>
                         </div>
                     </div>
                     <div class="row">
-                        <div class="col-lg-6" style="border: 1px solid black; text-align: center;  padding: 25px; margin: 10px;">
+                        <div class="col-lg-6 about-card">
                             <div><i class="fa-solid fa-envelope-circle-check" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                             <h4>Email</h4>
                             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=snhemanathan@gmail.com" style="text-decoration: none; color: #00ADB5;">snhemanathan@gmail.com</a>
                         </div>
-                        <div class="col-lg-5"  style="border: 1px solid black; text-align: center;  padding: 25px; margin: 10px;">
+                        <div class="col-lg-5 about-card">
                             <div><i class="fa-solid fa-feather" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                             <h4>Passion</h4>
-                            <p>Frontent Developer <br> & <br> Backend Developer</p>
+                            <p>Frontend Developer <br> & <br> Backend Developer</p>
                         </div>
                     </div>
                 </div>
             </div>
        </div>
    </section>
+   
    <section class="container" id="skills">
     <h2 style="border-bottom: 2px solid white; display: inline-block; color: #00ADB5;">Skills</h2>
       <div class="row">
           <div class="col-lg-12">
                <div class="row mt-4">
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-brands fa-html5" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>HTML</h6>
                         <p class="small">Building the structure of web pages</p>
                     </div>
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-brands fa-css3-alt" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>CSS</h6>
                         <p class="small">Styling and layout for webpages</p>
                     </div>
-                    <div class="col-md-3" style="border: 1px solid black; margin: 10px; padding: 20px; text-align: center;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-brands fa-bootstrap" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>Bootstrap</h6>
                         <p class="small">Responsive design framework</p>
                     </div>
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-solid fa-database" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>MySql</h6>
-                        <p class="small">Relational database managment</p>
+                        <p class="small">Relational database management</p>
                     </div>     
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-brands fa-js" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>Javascript</h6>
                         <p class="small">Interactive Web Programming</p>
                     </div> 
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-brands fa-react" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>React Js</h6>
                         <p class="small">Building Modern Web apps</p>
                     </div> 
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-brands fa-node-js" style="font-size: 2.5em; color: #00ADB5;"></i></div>
-                        <h6>NOde js</h6>
-                        <p class="small">Server-side javascript run time</p>
+                        <h6>Node js</h6>
+                        <p class="small">Server-side javascript runtime</p>
                     </div> 
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-solid fa-server" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>MongoDB</h6>
                         <p class="small">NoSQL database for scalability</p>
                     </div>                                                                                                
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-solid fa-server" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>Tailwind Css</h6>
                         <p class="small">utility-first css framework</p>
                     </div>  
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-brands fa-square-git" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>Git</h6>
                         <p class="small">Version Control system</p>
                     </div>  
-                    <div class="col-md-3" style="border: 1px solid black; padding: 20px; text-align: center; margin: 10px;">
+                    <div class="col-md-3 skill-card">
                         <div><i class="fa-brands fa-square-github" style="font-size: 2.5em; color: #00ADB5;"></i></div>
                         <h6>GitHub</h6>
-                        <p class="small">Code Hosting & Collabration</p>
+                        <p class="small">Code Hosting & Collaboration</p>
                     </div>                                                              
                </div>
           </div>
       </div>    
    </section>
+   
    <section class="container" id="contact">
        <h2 style="border-bottom: 2px solid white; display: inline-block; color: #00ADB5;">Contact</h2>
        <div class="row">
            <div class="col-lg-12">
                <div class="row mt-4">
                    <div class="col-md-6">
-                    <div style="display: flex; margin-bottom: 25px;">
+                    <div class="contact-info-card">
                        <div><i class="fa-solid fa-envelope rounded-circle bg-light" style="color: #00ADB5; padding: 15px;"></i></div>
                        <div style="margin-left: 20px;">
                           <p>Email <br> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=snhemanathan@gmail.com" style="text-decoration: none; color: #00ADB5;">snhemanathan@gmail.com</a></p>
                        </div>
                     </div> 
-                    <div style="display: flex; margin-bottom: 25px;">
+                    <div class="contact-info-card">
                         <div><i class="fa-solid fa-phone rounded-circle bg-light" style="color: #00ADB5; padding: 15px;"></i></div>
                         <div style="margin-left: 15px;">
                             <p>Phone <br> +91 9345826135</p>
                         </div>
                     </div> 
-                    <div style="display: flex;">
+                    <div class="contact-info-card">
                         <div><i class="fa-solid fa-location-arrow rounded-circle bg-light" style="color: #00ADB5; padding: 15px;"></i></div>
                         <div style="margin-left: 15px;">
                             <p>Location <br> Chennai, Tamilnadu</p>
@@ -297,61 +433,72 @@
                    </div>
                    <div class="col-md-6 mt-3">
                        <form action="" id="form">
-                           <!-- <label for="name">Name:</label> <br> -->
                            <input type="text" id="name" placeholder="Your Name"> <br>
-                           <!-- <label for="emali">Email:</label> <br> -->
                            <input type="email" id="email" placeholder="Your Email"> <br>
                            <textarea name="message" id="message" placeholder="Your Message ..."></textarea> <br>
-                           <button class="btn" style="background-color: #00ADB5;" id="btn">Send Message</button>
+                           <button class="btn btn-hover" style="background-color: #00ADB5; color: white;" id="btn">Send Message</button>
                            <p id="para" style="margin-top: 10px;"></p>
-                           <p id="error" style="margin-top: 10px;"></p>
+                           <p id="error" style="margin-top: 10px; color: #00ADB5;"></p>
                        </form>
                    </div>
                </div>
            </div>
        </div>
    </section>
+   
    <footer class="container" id="footer">
         <p>&copy; 2025 Hemanathan. All rights reserved</p>
         <p class="mb-1">
-            <a href="mailto:snhemanathan@gmail.com" class="text-light" id="change1">snhemanathan@gmail.com</a>
+            <a href="mailto:snhemanathan@gmail.com" class="text-light footer-link" id="change1">snhemanathan@gmail.com</a>
         </p>
         <p>
-            <a href="https://github.com/" target="_blank" class="text-light me-3" id="change2">GitHub</a>
-            <a href="https://www.linkedin.com/feed/" target="_blank" class="text-light me-3" id="change3">LinkedIn</a>
+            <a href="https://github.com/" target="_blank" class="text-light me-3 footer-link" id="change2">GitHub</a>
+            <a href="https://www.linkedin.com/feed/" target="_blank" class="text-light me-3 footer-link" id="change3">LinkedIn</a>
         </p>
    </footer>
-
 
    <script>
        const form = document.getElementById('form');
        const para = document.getElementById('para');
+       const error = document.getElementById('error');
 
        form.addEventListener('submit', (e) => {
-            
             e.preventDefault();
             
             const name = document.getElementById('name').value;
             const email = document.getElementById('email').value;
             const message = document.getElementById('message').value;
-            const btn = document.getElementById('btn');
             
-            if(!name || !email){
-                error.textContent = "Enter Your valid details";
+            error.textContent = "";
+            error.style.color = "#00ADB5";
+            
+            if(!name || !email || !message) {
+                error.textContent = "Please fill in all fields";
+                error.style.color = "#ff6b6b";
+                return;
             }
-            if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
-                // error.textContent ="Enter Your Required Email";
+            
+            if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                error.textContent = "Please enter a valid email address";
+                error.style.color = "#ff6b6b";
+                return;
             }
-            if(name === "" || email === "" || message === ""){
-
-            } else {
-                error.textContent = "Thanks for your response " + name;
-            }
+            
+            error.textContent = "Thank you for your message, " + name + "! I'll get back to you soon.";
+            error.style.color = "#00ADB5";
+            
+            console.log("Form submitted:", { name, email, message });
             
             form.reset();
-       })
+            
+            setTimeout(() => {
+                error.textContent = "";
+            }, 5000);
+       });
 
    </script>
+   
    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
-</html>
+</html> 
+
